@@ -1,0 +1,259 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #060d1f;
+  color: #e8f4fd;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header { text-align: center; }
+
+.badge {
+  display: inline-block;
+  background: #112244;
+  border: 1px solid #1e3a6e;
+  color: #4fc3f7;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #fffcfc;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #f54040;
+  letter-spacing: 0.05em;
+}
+
+.search-card {
+  background: #0d1b35;
+  border: 1px solid #1a2f55;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  background: #060d1f;
+  border: 1px solid #1a2f55;
+  border-radius: 10px;
+  padding: 13px 16px;
+  color: #e8f4fd;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus { border-color: #4fc3f7; }
+input::placeholder { color: #3a5070; }
+
+button {
+  background: #1a7fd4;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  white-space: nowrap;
+}
+
+button:hover  { background: #2196f3; }
+button:active { transform: scale(0.97); }
+
+.error-box {
+  display: none;
+  background: #1e0a0a;
+  border: 1px solid #5a1a1a;
+  color: #ff7070;
+  padding: 13px 16px;
+  border-radius: 12px;
+  font-size: 13.5px;
+}
+
+.weather-card {
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  background: #0d1b35;
+  border: 1px solid #1a2f55;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.city-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.city-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.city-country {
+  font-size: 13px;
+  color: #4a7aaa;
+  margin-top: 4px;
+}
+
+.city-section img {
+  width: 64px;
+  height: 64px;
+}
+
+.temp-section {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.temperature {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #ffd54f;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.condition {
+  font-size: 1rem;
+  color: #4fc3f7;
+  margin-top: 8px;
+  text-transform: capitalize;
+  letter-spacing: 0.04em;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #1a2f55;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-box {
+  background: #060d1f;
+  border: 1px solid #1a2f55;
+  border-radius: 12px;
+  padding: 14px 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stat-icon  { font-size: 1.4rem; }
+
+.stat-label {
+  font-size: 10.5px;
+  color: #4a6a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.stat-value {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #e8f4fd;
+}
+
+.forecast-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a6a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.forecast-box {
+  background: #060d1f;
+  border: 1px solid #1a2f55;
+  border-radius: 12px;
+  padding: 10px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.forecast-day {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.forecast-date {
+  font-size: 10px;
+  color: #4a6a8a;
+}
+
+.forecast-box img {
+  width: 36px;
+  height: 36px;
+}
+
+.forecast-temp-high {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffd54f;
+}
+
+.forecast-temp-low {
+  font-size: 12px;
+  color: #4a7aaa;
+}
+
+.forecast-cond {
+  font-size: 10px;
+  color: #4a6a8a;
+  line-height: 1.3;
+}
