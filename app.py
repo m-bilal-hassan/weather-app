@@ -8,9 +8,9 @@ API_KEY = os.getenv("WEATHERAPI_KEY")
 city = input("Enter city name: ")
 
 if not city:
-    print("Enter valid city name")
+    print("Enter a valid city name")
 elif not city.replace(" ", "").isalpha():
-    print("Sirf letters likhein.")
+    print("Please enter letters only.")
 else:
     url = f"https://api.weatherapi.com/v1/current.json?key={API_KEY}&q={city}&aqi=no"
     response = requests.get(url)
